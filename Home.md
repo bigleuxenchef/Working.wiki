@@ -104,3 +104,7 @@ in my case
 }
 
 ```
+
+
+tested reload messages persisted 
+javascript options '  opts.setStartAtSequence(<sequence number>);
