@@ -51,7 +51,7 @@ in my case
 
 
 `http://localhost:8222/varz 
-```html
+```json
 {
   "server_id": "1HfSQ31CL7vaWjmecj83vp",
   "version": "0.9.6",
