@@ -106,5 +106,9 @@ in my case
 ```
 
 
-tested reload messages persisted 
-javascript options '  opts.setStartAtSequence(<sequence number>);
+#Tested reload messages persisted 
+javascript options `opts.setStartAtSequence(<sequence number>);
+<sequence number> being the index of the last message received
+
+#tested multi subscriber
+
