@@ -112,3 +112,4 @@ javascript options `opts.setStartAtSequence(<sequence number>);
 
 #tested multi subscriber
 
+#what about cluster
