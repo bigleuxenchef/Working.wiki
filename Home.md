@@ -113,3 +113,12 @@ javascript options `opts.setStartAtSequence(<sequence number>);
 #tested multi subscriber
 
 #what about cluster
+
+
+
+#Monitoring
+
+```
+bin/nats-top -s 192.168.0.10 -m 8222 -n 10 -k
+```
+
