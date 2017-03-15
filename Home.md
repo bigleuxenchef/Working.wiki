@@ -15,7 +15,7 @@ in my case
 >./nats-streaming-server-v0.3.8
 ```
 
-### tested monitoring 
+### Tested monitoring 
 ```
 >cd nats-streaming-server-v0.3.8-darwin-amd64 -m 8222
 ```
