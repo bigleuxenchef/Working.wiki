@@ -19,7 +19,7 @@ in my case
 ```
 >cd nats-streaming-server-v0.3.8-darwin-amd64 -m 8222
 ```
-###Postman or curl
+### Postman or curl
 
 `http://localhost:8222/
 ```html
