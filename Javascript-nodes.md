@@ -46,3 +46,10 @@ continuing after groovy to investigate some ways to implement rules engines, try
 ## npm install nools
 
 
+
+
+## others
+
+jessrules
+
+json-rules-engines from java
